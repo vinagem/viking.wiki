@@ -10,13 +10,13 @@ Ngon.Club là cổng game bài đổi thưởng được chúng tôi đánh giá
 
 Thông qua cuộc trò chuyện trực tiếp với ban quản trị Ngon.Club, họ khẳng định rằng trong tương lai, Ngon.Club sẽ còn tiến xa hơn nữa và hứa hẹn sẽ mang lại nhiều trải nghiệm cực kỳ thú vị dành cho người chơi. Họ cũng liên tục cập nhật và sửa các lỗi trong game khiến cho những giây phút chơi game của bạn không bị gián đoạn.
 
-## 2. Bigo69.com
+## 2. Bigo69.Com
 
 Ra đời cùng thời với cổng game bài trực tuyến Ngon.Club nên Bigo69.com có lẽ là một trong những đối thủ hàng đầu của “cổng game bài số” đã nói đến ở trên. Bigo69.com cũng đã đáp ứng được nhiều tiêu chí mà chúng tôi đặt ra. Khi chơi game tại Bigo69.com, bạn sẽ được thử sức với rất nhiều game bài truyền thống như: tiến lên miền nam, phỏm, ba cây, tài xỉu, mậu binh, sâm lốc,… với giao diện và tính năng không ngừng được cập nhật. Giao diện dễ nhìn, cách sắp xếp các tính năng hợp lý giúp người chơi dễ dàng sử dụng. Không chỉ vậy, độ uy tín của cổng game bài đổi thưởng Bigo69.com cũng thuộc top hàng đầu, được nhiều người tin dùng kể từ khi thành lập cho đến thời điểm hiện tại.
 
 Bigo69.com hiện có rất nhiều sự kiện thú vị với nhiều phần quà hấp dẫn dành cho các game thủ. Nhanh tay đăng ký tài khoản để đấu trí với người chơi khác và giành về phần quà khủng nhất. Hãy trở thành người chiến thắng và chinh phục đấu trường Bigo69.com. Cổng game bài đổi thưởng Bigo69.com hứa hẹn sẽ mang đến những trận đấu cam go và quyết liệt nhất dành cho bạn và nhiều người chơi khác.
 
-## 3. Phatloc.net
+## 3. PhatLoc.Net
 
 Khác với hai cổng game bài “lâu đời” như ở trên, Phatloc.net chỉ vừa mới được thành lập cách đây không lâu, song lại vượt qua nhiều “bậc anh chị” khác và trở thành một trong những cổng game bài hot nhất hiện nay. Giao diện đẹp mắt, game đa dạng, phong phú, chất lượng hình ảnh sắc nét, âm thanh vui nhộn, lôi cuốn là những gì khiến cho Phatloc.net được nhiều người chơi ưu ái và yêu thích đến vậy. Không dừng lại ở đó, Phatloc.net còn liên tục cập nhật và mở ra một chuỗi các sự kiện lớn để khai trương và quảng bá tên tuổi, hấp dẫn rất nhiều game thủ kì cựu trong giới game bài trực tuyến hiện nay. Nhiều minigames được mở ra cùng với các chương trình quà tặng giftcode độc đáo, hứa hẹn sẽ có nhiều phần quà có giá trị dành cho người chơi.
  
